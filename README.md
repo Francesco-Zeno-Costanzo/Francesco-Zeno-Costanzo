@@ -5,9 +5,10 @@
   
   
 -  📌 I'm based in Pisa, Tuscany, Italy
--  🔭 I have a BSc degree in Physics
--  📊 I have an MSc degree in Theoretical Physics
--  💬 If you don't understand something about the codes, ask me, maybe it turns out that I was wrong somewhere, it would not be strange
+-  🎓 I have a BSc degree in Physics
+-  🔭 I have an MSc degree in Theoretical Physics
+-  📊 PhD student in Physics 
+-  💬 If something in my code is unclear or seems off, feel free to ask — I’m always happy to discuss and improve things together
 
 
   <br />
