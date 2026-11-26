@@ -19,15 +19,13 @@ creare una cartella chiamata chrome, e dentro un file
 chiamato: userChrome.css
 Di seguito il contenuto del file:
 */
-
-#sidebar-header {
-  /* display: none; */
-  visibility: collapse !important;
+#sidebar-panel-header {
+  display: none !important;
 }
 
 /* Configurazione larghezza sidebar */
 :root {
-  --thin-tab-width: 32px;  /* Larghezza minima della sidebar */
+  --thin-tab-width: 32px; /* Larghezza minima della sidebar */
   --wide-tab-width: 300px; /* Larghezza quando espansa */
 }
 
@@ -51,7 +49,25 @@ Di seguito il contenuto del file:
 #sidebar-box + #sidebar-splitter {
   display: none !important;
 }
-
+#main-window[titlepreface^="XXX"] #sidebar-main,
+#main-window[titlepreface^="XXX"] #sidebar-container,
+#main-window[titlepreface^="XXX"] #sidebar-launcher-splitter {
+  display: none !important;
+}
+/* Elimina bordi e spazi residui */
+#main-window[titlepreface^="XXX"] #sidebar-box {
+  padding: 0 !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+/* Elimina eventuali decorazioni del pannello Sidebery */
+#main-window[titlepreface^="XXX"] #sidebar-box #sidebar {
+  box-shadow: none !important;
+  border: none !important;
+  outline: none !important;
+  border-radius: 0 !important;
+}
 #main-window[titlepreface^="XXX"] .tabbrowser-tab{
   display: none !important;
 }
@@ -148,10 +164,9 @@ Di seguito il contenuto del file:
 
 /* Migliora la gestione dello spazio complessivo */
 #main-window[titlepreface^="XXX"] {
-  --tab-min-height: 0 !important;     /* Elimina l'altezza residua dei tab */
+  --tab-min-height: 0 !important; /* Elimina l'altezza residua dei tab */
   --toolbox-min-height: 0 !important; /* Evita spazi vuoti nella toolbox */
 }
-
 /*****************************************************************
 Impostazioni dell'estensione -> Styles editor:
 
